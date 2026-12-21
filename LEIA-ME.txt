@@ -1,0 +1,21 @@
+GLORIA PRATAS E FOLHEADOS — SITE ATUALIZADO
+
+O QUE ESTÁ INCLUÍDO
+- Página inicial com identidade preta, dourada e champagne.
+- Catálogo de joias e folheados com as fotos enviadas.
+- Área de beleza e cosméticos com as fotos enviadas.
+- Busca de peças, filtros por categoria e sacola.
+- Pedidos enviados para o WhatsApp comercial (11) 98591-3886.
+
+IMPORTANTE SOBRE OS PREÇOS
+Os preços dos cosméticos exibidos são sugestões provisórias e precisam ser confirmados com a responsável pelas compras antes de divulgar/vender. Os preços das joias aparecem como "consulte o valor" para não inventar valores. O botão de pedido envia uma consulta pelo WhatsApp; não há pagamento online ativo nesta versão.
+
+COMO ATUALIZAR NO GITHUB
+1. Extraia este ZIP no computador.
+2. Abra a pasta gloria_site.
+3. No repositório do GitHub, entre na aba Code.
+4. Envie/substitua o arquivo index.html e envie também a pasta assets inteira (com todas as imagens).
+5. Faça Commit changes.
+6. Aguarde o GitHub Pages atualizar e recarregue o site.
+
+Não envie apenas o ZIP: o GitHub Pages precisa do index.html e da pasta assets no repositório, no mesmo nível.
